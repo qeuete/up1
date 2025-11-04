@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Конвертер валют</title>
+</head>
+<body>
+<h1>Конвертер валют</h1>
+<form action="/converter" method="post">
+    <input type="number" name="amount" step="any" placeholder="Сумма" required>
+    <select name="from">
+        <option th:each="c : ${currencies}" th:value="${c}" th:text="${c}"></option>
+    </select>
+    в
+    <select name="to">
+        <option th:each="c : ${currencies}" th:value="${c}" th:text="${c}"></option>
+    </select>
+    <button type="submit">Конвертировать</button>
+</form>
+</body>
+</html>

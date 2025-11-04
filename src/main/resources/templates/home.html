@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+    <form method="get" action="/calc">
+        <input type="submit" value="Переход">
+    </form>
+
+    <form method="post" action="/home">
+        <input type="input" name="NamePrint">
+        <input type="submit" value="Отправить">
+    </form>
+
+    <h1 th:text="${name}"></h1>
+
+
+<a href="/calc">Переход по ссылке</a>
+</body>
+</html>
